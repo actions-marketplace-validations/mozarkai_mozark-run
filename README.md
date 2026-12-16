@@ -26,7 +26,7 @@ Runs on Linux and macOS runners. Full workflow: [examples/github-actions.yml](ex
 
 ## Any other CI: the Docker image
 
-`ghcr.io/aryank-08/mozark-run:1` — set the `MOZARK_*` variables and run `mozark-run`.
+`ghcr.io/mozarkai/mozark-run:1` — set the `MOZARK_*` variables and run `mozark-run`.
 
 | CI | Example |
 |---|---|
@@ -38,7 +38,7 @@ Runs on Linux and macOS runners. Full workflow: [examples/github-actions.yml](ex
 docker run --rm -v "$PWD:/work" -w /work \
   -e MOZARK_TOKEN -e MOZARK_API_URL -e MOZARK_ORG_ID -e MOZARK_APP_ID \
   -e MOZARK_PROJECT_ID -e MOZARK_SUITE_ID \
-  ghcr.io/aryank-08/mozark-run:1
+  ghcr.io/mozarkai/mozark-run:1
 ```
 
 ## Settings

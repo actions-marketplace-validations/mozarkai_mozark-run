@@ -23,7 +23,7 @@ pipeline {
     stage('App Studio suite') {
       agent {
         docker {
-          image 'ghcr.io/aryank-08/mozark-run:1'
+          image 'ghcr.io/mozarkai/mozark-run:1'
           reuseNode true
         }
       }

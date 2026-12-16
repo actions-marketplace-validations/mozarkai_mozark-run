@@ -5,7 +5,7 @@ pipelines:
     app-studio:
       - step:
           name: App Studio suite
-          image: ghcr.io/aryank-08/mozark-run:1
+          image: ghcr.io/mozarkai/mozark-run:1
           max-time: 60
           script:
             - export MOZARK_RESULTS_DIR=test-results   # Bitbucket shows test-results/**/*.xml in the Tests tab
