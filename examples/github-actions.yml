@@ -16,7 +16,7 @@ jobs:
 
       - run: ./gradlew assembleRelease
 
-      - uses: ARYANK-08/mozark-run@v1
+      - uses: mozarkai/mozark-run@v1
         with:
           mozark-token: ${{ secrets.MOZARK_TOKEN }}
           api-url: ${{ vars.MOZARK_API_URL }}

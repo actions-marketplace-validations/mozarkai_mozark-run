@@ -11,7 +11,7 @@ Run a Mozark App Studio test suite on real devices from CI. It uploads your buil
 ## GitHub Actions
 
 ```yaml
-- uses: ARYANK-08/mozark-run@v1
+- uses: mozarkai/mozark-run@v1
   with:
     mozark-token: ${{ secrets.MOZARK_TOKEN }}
     api-url: https://<app-studio-api>
